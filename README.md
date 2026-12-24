@@ -15,7 +15,7 @@
 
 A Monopoly-style board game generator set in the **Guadalajara Metropolitan Area (ZMG)**. Generates all game assets — board, property cards, fortune cards, rulebook — as print-ready HTML files.
 
-> **Demo** → [RemiH06.github.io/Metropoly](https://RemiH06.github.io/Metropoly)
+> **Demo** → [docs.remlam.dev/Metropoly](https://docs.remlam.dev/Metropoly)
 
 You can custom your own board just by modifying the csv!
 
